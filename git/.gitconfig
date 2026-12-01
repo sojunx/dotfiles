@@ -1,0 +1,19 @@
+[init]
+	defaultBranch = main
+[user]
+	email = 124080699+sojunx@users.noreply.github.com
+	name = Phat Hiep Le
+[push]
+	autoSetupRemote = true
+[fetch]
+	prune = true
+[pull]
+	rebase = true          # put local commits on top instead of merge commits
+[rebase]
+	autoStash = true       # pull works with uncommitted changes
+[merge]
+	conflictstyle = zdiff3 # conflicts also show the original text
+[diff]
+	algorithm = histogram  # more readable diffs
+[credential]
+	helper = osxkeychain
