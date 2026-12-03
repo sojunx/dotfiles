@@ -8,6 +8,10 @@ brew "zoxide"
 brew "zsh-autosuggestions"
 brew "zsh-syntax-highlighting"
 
+# Fonts
+cask "font-monaspace"
+cask "font-monaspice-nerd-font"
+
 # App
 cask "ghostty"
 cask "intellij-idea"

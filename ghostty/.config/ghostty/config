@@ -1,5 +1,7 @@
 # Ghostty — https://ghostty.org/docs/config
 font-size = 13
+font-family = "MonaspiceNe Nerd Font"
 background-opacity = 0.75
 background-blur-radius = 30
 macos-option-as-alt = true
+shell-integration-features = ssh-env,ssh-terminfo

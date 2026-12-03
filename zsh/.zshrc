@@ -1,6 +1,6 @@
 # ── Environment ───────────────────────────────────────────────
 eval "$(/opt/homebrew/bin/brew shellenv)"
-eval "$(mise activate zsh --shims)"  # shims: cheap at startup
+eval "$(mise activate zsh)"
 
 # ── History ───────────────────────────────────────────────────
 HISTFILE="$HOME/.zhistory"
@@ -30,8 +30,9 @@ zstyle ':completion:*' menu select                   # arrow-key menu
 zstyle ':completion:*' matcher-list 'm:{a-z}={A-Z}'  # case-insensitive
 
 # ── Aliases ───────────────────────────────────────────────────
-alias la="ls -la"
-alias ll="ls -l"
+alias ll="ls -alF --color=auto"
+alias la="ls -A --color=auto"
+alias ls="ls --color=auto"
 
 # ── Git ───────────────────────────────────────────────────────
 alias g="git"
@@ -39,6 +40,7 @@ alias gst="git status"
 alias ga="git add"
 alias gaa="git add --all"
 alias gc="git commit -v"
+alias gcl="git clone"
 alias gcmsg="git commit -m"
 alias gco="git checkout"
 alias gcb="git checkout -b"
