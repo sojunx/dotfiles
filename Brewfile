@@ -1,20 +1,20 @@
-# Cli
-brew "fzf"
-brew "git"
+brew "gh"
 brew "mise"
 brew "starship"
 brew "stow"
 brew "zoxide"
 brew "zsh-autosuggestions"
+brew "zsh-completions"
 brew "zsh-syntax-highlighting"
 
-# Fonts
 cask "font-monaspace"
 cask "font-monaspice-nerd-font"
 
-# App
+cask "claude-code"
 cask "ghostty"
 cask "intellij-idea"
 cask "raycast"
+cask "visual-studio-code"
 cask "yaak"
+cask "zalo"
 cask "zen"

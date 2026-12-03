@@ -1,0 +1,23 @@
+# Ghostty — https://ghostty.org/docs/config
+font-size = 13
+font-family = "MonaspiceNe Nerd Font Mono"
+background-opacity = 0.75
+background-blur-radius = 30
+shell-integration-features = ssh-env,ssh-terminfo,sudo
+
+# Use LEFT Option as Alt (Meta); right Option still types special chars (é, ü, …)
+macos-option-as-alt = left
+
+# Cmd+Left / Cmd+Right → start / end of line (Ctrl+A / Ctrl+E)
+keybind = cmd+left=text:\x01
+keybind = cmd+right=text:\x05
+
+# Option+Left / Option+Right → back / forward one word (Alt+B / Alt+F)
+keybind = alt+left=esc:b
+keybind = alt+right=esc:f
+
+# Cmd+Backspace → delete from cursor to start of line (Ctrl+U)
+keybind = cmd+backspace=text:\x15
+
+# Shift+Enter → insert newline instead of submitting (for Claude Code and similar TUIs)
+keybind = shift+enter=text:\x1b\r
